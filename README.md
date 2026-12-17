@@ -6,7 +6,7 @@ The admin panel for the **Kehilapp community board**: messages, members and
 member approval, for the administrators of one evacuated kibbutz community.
 Hebrew, right-to-left, React + TypeScript + MUI.
 
-> Part of a 3-tier system: [kehilapp-backend](https://github.com/amirg76/kehilapp-backend) (API) ·
+> Part of a 4-repo system: [kehilapp-backend](https://github.com/amirg76/kehilapp-backend) (API) ·
 > [kehilapp-front](https://github.com/amirg76/kehilapp-front) (resident app) ·
 > **kehilapp-admin (this repo)** · [kehilapp-devops](https://github.com/amirg76/kehilapp-devops) (Docker, proxy, server)
 
